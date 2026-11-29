@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from an S3 URI string like 's3://my-bucket-name/path/to/object'",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON CloudFormation template snippet that defines an AWS IAM role with a trust policy allowing EC2 instances to assume it",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that takes an AWS region name and returns the corresponding EC2 endpoint URL",
+    "format": "python"
+  }
+]
